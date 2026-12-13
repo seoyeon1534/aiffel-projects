@@ -7,7 +7,7 @@
 
 | 기간 | 인원 / 내 역할 | 데이터 | 주요 도구 |
 |---|---|---|---|
-| 2026-08-21 ~ 08-25 | 팀 프로젝트 / 내 역할: 분석 설계와 분석 전반을 직접 수행 (분석 설계서 작성, 전처리, 로지스틱 회귀·통제변수 모형, k-prototypes 세그먼테이션, 교호작용 검정) | [Kaggle Marketing Campaign (iFood CRM)](https://www.kaggle.com/datasets/rodsaldanha/arketing-campaign), 원본 2,240행 → 전처리 후 2,036행 | Python, pandas, statsmodels(로지스틱 회귀), kmodes(k-prototypes), scikit-learn(PCA), matplotlib |
+| 2026-08-21 ~ 08-25 | 5명 팀 / 내 역할: 분석 설계와 분석 전반을 직접 수행 (분석 설계서 작성, 전처리, 로지스틱 회귀·통제변수 모형, k-prototypes 세그먼테이션, 교호작용 검정) | [Kaggle Marketing Campaign (iFood CRM)](https://www.kaggle.com/datasets/rodsaldanha/arketing-campaign), 원본 2,240행 → 전처리 후 2,036행 | Python, pandas, statsmodels(로지스틱 회귀), kmodes(k-prototypes), scikit-learn(PCA), matplotlib |
 
 ![k-prototypes 세그먼트 PCA 산점도](images/fig2_segments_pca.png)
 
