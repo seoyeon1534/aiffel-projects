@@ -1,0 +1,30 @@
+# 이 레포에 포함하지 않는 폴더 (다른 레포 또는 별도 관리)
+/\[프로젝트4\] CX 분석 파이프라인 구축/
+/\[개인프로젝트1\] 토스 리뷰 분석/
+/\[개인프로젝트2\]_금융소비데이터 w.JS/
+/\[아이펠 365챌린지\]/
+
+# 로컬 작업 파일
+/.claude/
+/포트폴리오_정리_계획.md
+/_local_backup/
+CLAUDE.md
+AI_CONTEXT.md
+
+# 캐시·압축
+__pycache__/
+.ipynb_checkpoints/
+*.zip
+*.tar
+
+# 프로젝트 1: 원본 데이터 (Kaggle에서 내려받기)
+/01-campaign-response-analysis/data/raw/
+
+# 프로젝트 2: 데이터 파일 (README만 추적)
+/02-starbucks-reward-dashboard/data/*
+!/02-starbucks-reward-dashboard/data/README.md
+
+# 프로젝트 3
+/03-heritage-demand-forecast/tools/legacy/
+/03-heritage-demand-forecast/outputs/
+/03-heritage-demand-forecast/report/AI_CONTEXT.md
