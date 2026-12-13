@@ -4,11 +4,11 @@
 
 | 기간 | 인원 / 내 역할 | 데이터 | 주요 도구 |
 |---|---|---|---|
-| 2026-09-10 ~ 09-14 | 4명 팀 / H1(무임승차) 담당, 분석 교차검증, 발표·대시보드 제작 (발표자료 부록 역할분담 표 기준) | [Kaggle Starbucks app customer reward program data](https://www.kaggle.com/datasets/blacktile/starbucks-app-customer-reward-program-data), 고객 17,000명 · 이벤트 306,534행 | Python, pandas, scipy(카이제곱·Mann-Whitney U·Cochran-Armitage 추세검정), statsmodels(로지스틱 회귀) |
+| 2026-09-10 ~ 09-14 | 4명 팀 / H1(무임승차) 담당, 분석 교차검증, 발표·대시보드 제작 | [Kaggle Starbucks app customer reward program data](https://www.kaggle.com/datasets/blacktile/starbucks-app-customer-reward-program-data), 고객 17,000명 · 이벤트 306,534행 | Python, pandas, scipy(카이제곱·Mann-Whitney U·Cochran-Armitage 추세검정), statsmodels(로지스틱 회귀) |
 
 ![가설 검정 결과 통합표 (발표자료 11쪽)](images/fig1_hypothesis_results_table.png)
 
-**🎤 발표자료**: [reports/presentation.pdf](reports/presentation.pdf) (15쪽) · **📓 노트북**: [01 EDA·전처리](notebooks/01_eda_preprocessing.ipynb) · [02 H1 무임승차 검정](notebooks/02_h1_free_rider_test.ipynb) · **📊 대시보드**: 이 레포에 없음 (아래 5절 참고)
+**🎤 발표자료**: [reports/presentation.pdf](reports/presentation.pdf) (15쪽) · **📓 노트북**: [01 EDA·전처리](notebooks/01_eda_preprocessing.ipynb) · [02 H1 무임승차 검정](notebooks/02_h1_free_rider_test.ipynb) · **📊 대시보드**: [dashboard/index.html](dashboard/index.html) (리워드 손익 감사, 브라우저에서 열기)
 
 ## 1. 문제 정의
 
@@ -119,7 +119,7 @@
   - 난이도별 비율이 단조 증가가 아니라 선형 로짓과 추세검정의 가정을 점검해야 한다. 로지스틱 모델의 Pseudo R²는 0.027로 낮다.
   - 매칭 짝은 오퍼 타입과 난이도를 맞췄지만 기간(duration)은 맞지 않았다 (짝1 7일 vs 5일, 짝2 7일 vs 10일, 웹 쌍 7일 vs 5일). 채널 효과가 기간 효과와 섞였을 수 있다.
   - 기존 정의(미열람 완료만)의 비율은 노트북에 출력되지 않아 재정의 전후 비율 차이를 직접 확인할 수 없다.
-- **빠진 자료**: 인터랙티브 대시보드(HTML)는 이 레포에 없다. 확인 필요: 노트북 cell 15가 저장하도록 한 `거래금액_박스플롯.png`는 파일이 없어 노트북 출력에서 추출해 `images/fig4_transaction_amount_boxplot.png`로 두었다.
+- **참고**: 노트북 cell 15가 저장하도록 한 `거래금액_박스플롯.png`는 파일이 없어 노트북 출력에서 추출해 `images/fig4_transaction_amount_boxplot.png`로 두었다.
 
 ## 6. 폴더 구조 · 재현 방법
 
@@ -130,6 +130,7 @@
 │   ├── 01_eda_preprocessing.ipynb     18셀. 원본 로드, 프로필·오퍼·거래 전처리, EDA
 │   └── 02_h1_free_rider_test.ipynb    7셀. H1 무임승차 검정 (마크다운 셀 없음)
 ├── reports/presentation.pdf           최종 발표자료 (15쪽)
+├── dashboard/index.html               인터랙티브 대시보드 (Chart.js, 인터넷 연결 필요)
 ├── data/README.md                     데이터 출처·테이블 설명 (데이터 파일은 Git 제외)
 └── images/                            README 그림
 ```

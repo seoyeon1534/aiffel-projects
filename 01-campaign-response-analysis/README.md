@@ -8,7 +8,7 @@
 
 ![k-prototypes 세그먼트 PCA 산점도](images/fig2_segments_pca.png)
 
-**📄 최종 보고서**: 레포에 없음 (아래 5절 "빠진 자료" 참고) · **📓 분석 노트북**: [notebooks/01_campaign_analysis.ipynb](notebooks/01_campaign_analysis.ipynb)
+**🎤 최종 발표자료**: [reports/presentation.pdf](reports/presentation.pdf) (20쪽, 7차 캠페인 예산 배분 제언 포함) · **📓 분석 노트북**: [notebooks/01_campaign_analysis.ipynb](notebooks/01_campaign_analysis.ipynb)
 
 ## 1. 문제 정의
 
@@ -59,7 +59,7 @@ CRM 팀이 7차 캠페인 대상을 고를 때, 6차 캠페인 반응(`Response`
 
 ## 4. 제언
 
-노트북에는 결론·제언 텍스트 셀이 없다 (마크다운 셀 0개). 최종 제언은 레포에 없는 발표자료에 있으며, 이 README는 노트북 출력에서 확인되는 사실만 적는다.
+노트북에는 결론·제언 텍스트 셀이 없다 (마크다운 셀 0개). 최종 제언은 [발표자료](reports/presentation.pdf) 9~12쪽에 있다.
 
 - 노트북 수치로 말할 수 있는 것: 과거 수락 이력이 있는 고객은 6차 반응률이 41.4%로 없는 고객(8.6%)보다 높고, 이 격차는 관측 변수를 통제해도 크게 줄지 않는다. 세그먼트별 차이는 통계적으로 확정되지 않았다.
 
@@ -71,13 +71,13 @@ CRM 팀이 7차 캠페인 대상을 고를 때, 6차 캠페인 반응(`Response`
   - Model B의 소비·채널 변수는 과거 수락의 결과일 수 있어(매개변수 위험), 오즈비를 "직접효과"로 단정할 수 없다 (cell 8 주석).
   - 노트북 cell 17의 기준 세그먼트 이름이 `high_Income_Young_Adults`로 쓰여 있으나 저장된 파일의 세그먼트명은 `VIP_Core_Customers`다. 코드가 의도대로 VIP를 기준으로 동작했는지(주석과 이름 불일치) 재확인이 필요하다.
   - 세그먼트 변수는 인구통계(Income, Age, Children, Education, Marital_Status)만 사용했다.
-- **빠진 자료**: 최종 발표자료(PDF)는 레포에 없다. 확인 필요.
 
 ## 6. 폴더 구조 · 재현 방법
 
 ```
 01-campaign-response-analysis/
 ├── README.md
+├── reports/presentation.pdf           최종 발표자료 (20쪽)
 ├── notebooks/01_campaign_analysis.ipynb   분석 노트북 (실행 결과 저장, 마크다운 셀 없음)
 ├── data/
 │   ├── marketing_clean.csv                전처리 완료본 (2,036행, 32컬럼)
